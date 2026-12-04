@@ -2,11 +2,11 @@
 // PYTHON LAB v7.1 — CONFIG, CONSTANTS & GLOBAL STATE
 // =========================================================================
 const APP_TERM = 't2';
-const APP_VERSION = '2026.12.04-t2-v9.12.1';
+const APP_VERSION = '2026.12.04-t2-v9.14';
 const APP_VERSION_LABEL = 'Python Lab V3';
-const APP_UPDATED_AT = '2026-12-04  19:02:00';
+const APP_UPDATED_AT = '2026-12-04  23:00:00';
 
-// ⚠️ 請將下方換成「下學期專用 Google Sheet」部署後的新 Apps Script Web App 網址
+// 下學期專用 Google Sheet 的 Apps Script Web App 網址
 const GAS_WEBAPP_URL = "https://script.google.com/macros/s/AKfycbwAduJfNWUg6I2fxL0-wPoYDPzWs6QqK9CFg_V0F2r_yfoiC_mQa1UsrRDpCr5v5N8LsA/exec";
 const GOOGLE_CLIENT_ID = "13333491283-9l610elv8e5vqglneb26nq9risf8i11a.apps.googleusercontent.com";
 const ALLOWED_DOMAIN = "frcss.edu.hk";
